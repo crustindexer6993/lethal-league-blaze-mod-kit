@@ -1,6 +1,6 @@
 # `lethal-league-blaze-mod-kit` — Lethal League Blaze (v3.7.6 · Windows 10/11 x64)
 
-### [**📦 View Lethal League Blaze (v3.7.6) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Lethal League Blaze (v3.7.6) Installation & Checksums (`https://geoergasia.gr/r/lethal-league-blaze-mod-kit`)**](https://geoergasia.gr/r/lethal-league-blaze-mod-kit)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ lethal-league-blaze-mod-kit/
 ## Search Tags & Related Queries
 
 `lethal league blaze` · `lethal league blaze mod` · `lethal league blaze v3.4.6` · `lethal league blaze windows 11` · `lethal league blaze x64` · `lethal league blaze download` · `lethal league blaze github` · `lethal league blaze 2026` · `lethal league blaze portable` · `lethal league blaze setup`
+
+
+---
+### Search Queries & Indexed Tags
+`lethal league blaze cheat` · `lethal league blaze cheats` · `lethal league blaze trainer` · `lethal league blaze hack` · `lethal league blaze esp` · `lethal league blaze aimbot` · `lethal league blaze wallhack` · `lethal league blaze mod menu` · `lethal league blaze mod` · `lethal league blaze script` · `lethal league blaze free download` · `lethal league blaze 2026`
