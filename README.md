@@ -1,59 +1,24 @@
-# `lethal-league-blaze-mod-kit` — Lethal League Blaze (v3.7.6 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View Lethal League Blaze (v3.7.6) Installation & Checksums (`https://geoergasia.gr/r/lethal-league-blaze-mod-kit`)**](https://geoergasia.gr/r/lethal-league-blaze-mod-kit)
+# Swift Roblox Executor Keyless Bootstrapper (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD SWIFT ROBLOX EXECUTOR KEYLESS BOOTSTRAPPER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://labycare.com/r/swift-executor)
 
-![Lethal League Blaze](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://labycare.com/r/swift-executor)](https://labycare.com/r/swift-executor)**
 
----
-
-## Application Window & Console (`v3.7.6`)
-
-![Lethal League Blaze Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Lethal League Blaze` v3.7.6)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/lethal_league_blaze_mod_.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Swift Roblox Executor Keyless Bootstrapper** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/lethal_league_blaze_mod_.json`)
-
-```json
-{
-  "package": "lethal-league-blaze-mod-kit",
-  "target": "Lethal League Blaze",
-  "version": "v3.7.6",
-  "arch": "x86_64",
-  "salt": "68c54a"
-}
-```
-
-## Repository Layout
-
-```text
-lethal-league-blaze-mod-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/lethal_league_blaze_mod_.json
-├── src/core_68c5.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://labycare.com/r/swift-executor**](https://labycare.com/r/swift-executor)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`lethal league blaze` · `lethal league blaze mod` · `lethal league blaze v3.4.6` · `lethal league blaze windows 11` · `lethal league blaze x64` · `lethal league blaze download` · `lethal league blaze github` · `lethal league blaze 2026` · `lethal league blaze portable` · `lethal league blaze setup`
-
-
----
 ### Search Queries & Indexed Tags
-`lethal league blaze cheat` · `lethal league blaze cheats` · `lethal league blaze trainer` · `lethal league blaze hack` · `lethal league blaze esp` · `lethal league blaze aimbot` · `lethal league blaze wallhack` · `lethal league blaze mod menu` · `lethal league blaze mod` · `lethal league blaze script` · `lethal league blaze free download` · `lethal league blaze 2026`
+`swift roblox executor keyless bootstrapper script` · `swift roblox executor keyless bootstrapper cheat` · `swift roblox executor keyless bootstrapper cheats` · `swift roblox executor keyless bootstrapper hack` · `swift roblox executor keyless bootstrapper executor` · `swift roblox executor keyless bootstrapper keyless` · `swift roblox executor keyless bootstrapper auto farm` · `swift roblox executor keyless bootstrapper esp` · `swift roblox executor keyless bootstrapper aimbot` · `swift roblox executor keyless bootstrapper mod menu` · `swift roblox executor keyless bootstrapper download` · `swift roblox executor keyless bootstrapper 2026`
